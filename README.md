@@ -1,3 +1,3 @@
 # Restaurant Berlinchen – Vorschau
 
-Private preview of the new website. Not the live site, not indexed.
+Preview of the new website by edwinjostonc. Not the live site, not indexed.
